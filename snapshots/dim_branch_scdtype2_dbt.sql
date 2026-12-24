@@ -16,7 +16,7 @@
             'CONTACT_PHONE', 
             'IS_ACTIVE', 
             'UPDATED_AT'
-        ],
+        ], 
         post_hook = "{{ update_snapshot_active_flag(this) }}"
     )
 }}
