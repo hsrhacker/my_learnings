@@ -14,5 +14,5 @@ P_CONTAINER,
 P_RETAILPRICE,
 P_COMMENT,
 CURRENT_TIMESTAMP() AS INSERT_DATE
-FROM {{ source('hari_source', 'PART')}}
+FROM {{ source('snowflake_sample', 'part')}}
 

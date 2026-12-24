@@ -11,4 +11,4 @@ PS_AVAILQTY,
 PS_SUPPLYCOST,
 PS_COMMENT,
 CURRENT_TIMESTAMP() AS INSERT_DATE
-FROM {{ source('hari_source','partsupp') }}
+FROM {{ source('snowflake_sample','partsupp') }}
