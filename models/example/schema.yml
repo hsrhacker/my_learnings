@@ -19,7 +19,6 @@ models:
         data_tests:
           - unique
           - not_null
-version: 2
 
 sources:
   - name: hari_source
@@ -27,14 +26,11 @@ sources:
     schema: PUBLIC
     tables:
       - name: c_table
-    
       - name: control_table
 
-  - name: hari_source
+  - name: snowflake_sample
     database: SNOWFLAKE_SAMPLE_DATA
     schema: TPCH_SF10
     tables:
-    - name: PART
-    - name: partsupp
-
-   
+      - name: part
+      - name: partsupp
