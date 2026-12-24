@@ -1,0 +1,40 @@
+
+version: 2
+
+models:
+  - name: my_first_dbt_model
+    description: "A starter dbt model"
+    columns:
+      - name: id
+        description: "The primary key for this table"
+        data_tests:
+          - unique
+          - not_null
+
+  - name: my_second_dbt_model
+    description: "A starter dbt model"
+    columns:
+      - name: id
+        description: "The primary key for this table"
+        data_tests:
+          - unique
+          - not_null
+version: 2
+
+sources:
+  - name: hari_source
+    database: HARISH
+    schema: PUBLIC
+    tables:
+      - name: c_table
+    
+      - name: control_table
+
+  - name: hari_source
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF10
+    tables:
+    - name: PART
+    - name: partsupp
+
+   

@@ -1,0 +1,29 @@
+C_ID,C_NAME,C_ADD,C_STATE,C_FD
+1, 'Ravi', 'Hyderabad', 'Telangana', 'Excellent service'
+2, 'Rani', 'Bangalore', 'Karnataka', 'Good experience'
+3, 'Rahul', 'Chennai', 'Tamil Nadu', NULL
+4, 'Priya', NULL, 'Andhra Pradesh', 'Fast delivery'
+5, 'Suresh', 'Mumbai', NULL, 'Average service'
+6, 'Lakshmi', 'Vijayawada', 'Andhra Pradesh', 'Good quality'
+7, NULL, 'Pune', 'Maharashtra', 'Excellent product'
+8, 'Anil', 'Delhi', 'Delhi', NULL
+9, 'Sneha', 'Mysore', 'Karnataka', 'Very good'
+10, 'Harish', 'Anantapur', 'Andhra Pradesh', 'Outstanding service'
+11, NULL, NULL, 'Telangana', 'Good service'
+12, 'Kiran', 'Kurnool', NULL, NULL
+13, 'Meena', 'Tirupati', 'Andhra Pradesh', 'Satisfied'
+14, 'Arjun', NULL, NULL, 'Needs improvement'
+15, NULL, 'Warangal', 'Telangana', NULL
+16, 'Divya', 'Kochi', 'Kerala', 'Excellent'
+17, 'Naveen', 'Guntur', 'Andhra Pradesh', NULL
+18, 'Pooja', NULL, 'Karnataka', 'Good'
+19, NULL, 'Nellore', NULL, 'Average'
+20, 'Manoj', 'Visakhapatnam', 'Andhra Pradesh', NULL
+21, 'Nandhu', 'Guntur', 'Andhra Pradesh', NULL
+22, 'abhi', NULL, 'Karnataka', 'Good'
+23, NULL, 'Nellore', NULL, 'Average'
+24, 'anji', 'Visakhapatnam', 'Andhra Pradesh', NULL
+25, 'Nandhu', 'Guntur', 'Andhra Pradesh', NULL
+26, 'abhi', NULL, 'Karnataka', 'Good'
+27, NULL, 'Nellore', NULL, 'Average'
+28, 'anji', 'Visakhapatnam', 'Andhra Pradesh', NULL
