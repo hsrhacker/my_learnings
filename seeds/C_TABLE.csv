@@ -29,3 +29,5 @@ C_ID,C_NAME,C_ADD,C_STATE,C_FD
 28, 'anji', 'Visakhapatnam', 'Andhra Pradesh', NULL
 29, gopi, 'rajoli', tg, 'Average'
 30, 'ramu', 'Visakhapatnam', 'Andhra Pradesh', NULL
+31, gopal, 'rajoli', tg, 'Average'
+32, 'ram', 'Visakhapatnam', 'Andhra Pradesh', NULL
